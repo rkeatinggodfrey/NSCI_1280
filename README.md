@@ -1,2 +1,3 @@
-# NSCI_1280
+# NSCI 1280: Neurogenomics
+
 Middlebury College Winter Term Neurogenomics Course
