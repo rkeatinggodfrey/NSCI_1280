@@ -10,4 +10,4 @@ Recent advances in genomics underlie profound shifts in our ability to identify 
 
 ### Pipeline
 
-[Pipeine](./images/GenomeAssemblyAnnotationPipeline.png)
+![Genome assmembly and annotation pipeline](./images/GenomeAssemblyAnnotationPipeline.png)
