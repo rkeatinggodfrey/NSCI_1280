@@ -8,6 +8,17 @@ Recent advances in genomics underlie profound shifts in our ability to identify 
 
 ### Course Objectives
 
-### Pipeline
+1. Define and explain key genome assembly- and sequencing-related concepts using appropriate scientific vocabulary.
+2. Navigate and utilize the UNIX command-line environment for genome data analysis.
+3. Retrieve datasets from NCBI and perform initial quality control and preprocessing.
+4. Assemble genomes and assess assembly quality.
+5. Identify and remove potential contaminants from genomic datasets.
+6. Understand the principles of genome annotation and apply basic annotation techniques to identify genome features.
+7. Analyze and interpret results from annotation pipelines, including identifying transposons and structural variations.
+8. Apply the concepts learned in class to identify genes associated with disease of the nervous system and compare them across species.
+9. Collaborate in interactive exercises reinforcing theoretical concepts through creative problem-solving.
+10. Critically evaluate the use of genomic datasets to apply different concepts and analyses.
+
+### Overview of Genomics Pipeline
 
 ![Genome assmembly and annotation pipeline](./images/GenomeAssemblyAnnotationPipeline.png)
