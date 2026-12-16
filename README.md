@@ -14,8 +14,8 @@ Recent advances in genomics underlie profound shifts in our ability to identify 
 4. Assemble genomes and assess assembly quality.
 5. Identify and remove potential contaminants from genomic datasets.
 6. Understand the principles of genome annotation and apply basic annotation techniques to identify genome features.
-7. Analyze and interpret results from annotation pipelines, including identifying transposons and structural variations.
-8. Apply the concepts learned in class to identify genes associated with disease of the nervous system and compare them across species.
+7. Analyze and interpret results from annotation pipelines, including functional annotation and ortholog analysis.
+8. Apply the concepts learned in class to identify receptor genes of the nervous system receptors and compare across species.
 9. Collaborate in interactive exercises reinforcing theoretical concepts through creative problem-solving.
 10. Critically evaluate the use of genomic datasets to apply different concepts and analyses.
 
