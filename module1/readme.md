@@ -1,11 +1,9 @@
-<h1 align = "center"> Lecture 01: Introduction to computing for genomics</h1>
-
-<h2 align = "center"> NSCI 1280 Neurogenomics</h2>
+<h1 align = "center"> Module 01: Introduction to computing for genomics</h1>
 
 
 ## **Introduction**
 
-Performing ‘omics analyses does begin by installing Linux to your local machine. 
+Performing ‘omics analyses does not begin by installing Linux to your local machine. 
 Instead, it begins by learning to *remote access into* (SSH) an institutional server, cloud instance, or **H**igh **P**erformance **C**luster.
 
 <p align="center">
@@ -28,7 +26,7 @@ cd # change directory (move from one foler to another)
 ```bash
 mkdir # make a new directory
 touch # create a new file
-nano # create a new file
+nano # create a new file or edit existing file 
 ```
 
 *Example*: ```mkdir sequences``` will make a new folder called "sequences"

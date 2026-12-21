@@ -15,10 +15,31 @@ Recent advances in genomics underlie profound shifts in our ability to identify 
 5. Identify and remove potential contaminants from genomic datasets.
 6. Understand the principles of genome annotation and apply basic annotation techniques to identify genome features.
 7. Analyze and interpret results from annotation pipelines, including functional annotation and ortholog analysis.
-8. Apply the concepts learned in class to identify receptor genes of the nervous system receptors and compare across species.
+8. Apply the concepts learned in class to identify genes of the nervous system receptors and compare across species.
 9. Collaborate in interactive exercises reinforcing theoretical concepts through creative problem-solving.
 10. Critically evaluate the use of genomic datasets to apply different concepts and analyses.
 
 ### Overview of Genomics Pipeline
 
-![Genome assmembly and annotation pipeline](./images/GenomeAssemblyAnnotationPipeline.png)
+
+### Detailed Course Schedule
+
+| Date | Lecture | Topics & Skills | Softwares| Readings |
+| -------- | -------- | -------- | -------- |-------- |
+| **MODULE I: INTRODUCTION TO (NEURO) GENOMICS** |  |  |   |
+| Tue. Jan 5th | Computing for genomics | Genomics, HPCs, Shell commands, sequence data | ```sra-toolkit``` ```longqc``` | readings |
+| **MODULE II: GENOME ASSEMBLY** |  |  |   |
+| Wed. Jan 6th | Genome Assembly | Assembly methods, kmers, de Bruijn graphs | ```kmc``` ```hifiasm```     | [Cheng et al. 2021](https://doi.org/10.1038/s41592-020-01056-5) Main & Results sections|
+| **MODULE III: ASSEMBLY** |  |  |   |
+| Thu. Jan 7th | Assembly Quality Assessment | Assembly statistics & blobplots|  ```busco``` ```blobtools``` | readings |
+| **MODULE IV: GENOME ANNOTATION** |  |  |   |
+| Tue. Jan 12th | Repeat Masking | Repeated elements|  ```repeatmodeler``` ```repeatmasker``` | readings |
+| Wed. Jan 13th | Structural Annotation | Evidence-guided and *Ab inito* methods|  ```Braker``` ```Helixer``` | readings |
+| Thu. Jan 14th | Functional Annotation | BLAST-based methods|  ```eggNOGmapper``` | readings |
+| **MODULE IV: CLASS PROJECT** |  |  |   |
+| Tue. Jan 18th | Species Exploration | Research Methods|  | readings |
+| Wed. Jan 19th | Genome Annotation | Additional species annotations |  | readings |
+| Thu. Jan 20th | Comparative genomics | Find orthologs| ```Orthofinder``` | readings |
+| Tue. Jan 25th | Comparative neurogenomics | Explore gene trees| ```R::ggtree``` | readings |
+| Wed. Jan 26th | Group project work day | Summarize results|  | readings |
+| Thu. Jan 27th | Presentations & class project summary | Discuss results & interpretation|  | readings |
