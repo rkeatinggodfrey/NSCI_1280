@@ -24,21 +24,35 @@ Recent advances in genomics underlie profound shifts in our ability to identify 
 
 ### Detailed Course Schedule
 
+**MODULE I: INTRODUCTION TO (NEURO) GENOMICS**
 | Date | Lecture | Topics & Skills | Softwares| Readings |
 | -------- | -------- | -------- | -------- |-------- |
-| **MODULE I: INTRODUCTION TO (NEURO) GENOMICS** |  |  |   |
 | Tue. Jan 5th | Computing for genomics | Genomics, HPCs, Shell commands, sequence data | ```sra-toolkit``` ```longqc``` | readings |
-| **MODULE II: GENOME ASSEMBLY** |  |  |   |
+
+**MODULE II: GENOME ASSEMBLY**
+| Date | Lecture | Topics & Skills | Softwares| Readings |
+| -------- | -------- | -------- | -------- |-------- |
 | Wed. Jan 6th | Genome Assembly | Assembly methods, kmers, de Bruijn graphs | ```kmc``` ```hifiasm```     | [Cheng et al. 2021](https://doi.org/10.1038/s41592-020-01056-5) Main & Results sections|
-| **MODULE III: ASSEMBLY** |  |  |   |
+
+
+**MODULE III: QUALITY ASSESSEMENT**
+| Date | Lecture | Topics & Skills | Softwares| Readings |
+| -------- | -------- | -------- | -------- |-------- |
 | Thu. Jan 7th | Assembly Quality Assessment | Assembly statistics & blobplots|  ```busco``` ```blobtools``` | readings |
-| **MODULE IV: GENOME ANNOTATION** |  |  |   |
+
+
+**MODULE IV: GENOME ANNOTATION**
+| Date | Lecture | Topics & Skills | Softwares| Readings |
+| -------- | -------- | -------- | -------- |-------- |
 | Tue. Jan 12th | Repeat Masking | Repeated elements|  ```repeatmodeler``` ```repeatmasker``` | readings |
 | Wed. Jan 13th | Structural Annotation | Evidence-guided and *Ab inito* methods|  ```Braker``` ```Helixer``` | readings |
 | Thu. Jan 14th | Functional Annotation | BLAST-based methods|  ```eggNOGmapper``` | readings |
-| **MODULE IV: CLASS PROJECT** |  |  |   |
+
+**MODULE IV: CLASS PROJECT**
+| Date | Lecture | Topics & Skills | Softwares| Readings |
+| -------- | -------- | -------- | -------- |-------- |
 | Tue. Jan 18th | Species Exploration | Research Methods|  | readings |
-| Wed. Jan 19th | Genome Annotation | Additional species annotations |  | readings |
+| Wed. Jan 19th | Genome Annotation | New annotations |  | readings |
 | Thu. Jan 20th | Comparative genomics | Find orthologs| ```Orthofinder``` | readings |
 | Tue. Jan 25th | Comparative neurogenomics | Explore gene trees| ```R::ggtree``` | readings |
 | Wed. Jan 26th | Group project work day | Summarize results|  | readings |
