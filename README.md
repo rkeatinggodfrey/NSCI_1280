@@ -1,6 +1,11 @@
-# NSCI 1280: Neurogenomics
+<h2 align = "center"> Middlebury College Winter Term Neurogenomics Course</h2>
+<h3 align = "center"> NSCI 1280: Neurogenomics</h3>
 
-## Middlebury College Winter Term Neurogenomics Course
+### Instructor Information
+R. Keating Godfrey (She/Her)
+
+### Syllabus 
+You can find the full course syllabus [here]()
 
 ### Course Description
 
