@@ -7,7 +7,7 @@ Performing ‘omics analyses does not begin by installing Linux to your local ma
 Instead, it begins by learning to *remote access into* (SSH) an institutional server, cloud instance, or **H**igh **P**erformance computing **C**luster.
 
 <p align="center">
-  <img src="../images/lecture_01_vocabulary.png" alt="intro to computing vocabulary" width="1000">
+  <img src="../images/lecture_01_vocabulary.jpg" alt="intro to computing vocabulary" width="1000">
 </p>
 
 
