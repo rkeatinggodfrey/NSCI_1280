@@ -1,7 +1,12 @@
-<h1 align = "center"> Module 01: Introduction to computing for genomics</h1>
+<h1 align = "center"> Module I Introduction to computing for genomics</h1>
 
 
 ## **Introduction**
+
+<p align="center">
+  <img src="../images/lecture_01_how_genomics.jpg" alt="intro to computing vocabulary" width="1000">
+</p>
+
 
 Performing ‘omics analyses does not begin by installing Linux to your local machine. 
 Instead, it begins by learning to *remote access into* (SSH) an institutional server, cloud instance, or **H**igh **P**erformance computing **C**luster.
