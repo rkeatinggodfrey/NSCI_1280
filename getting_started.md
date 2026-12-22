@@ -17,14 +17,16 @@ In order perform analyses in this course, you will need to
 ### Install Git
 
 
-### Tunnel into HPC using 
+### Tunnel into HPC using Remote-Tunnels extension
+
+Follow instructions on the [Middlebury HPC documentation](https://middlebury.github.io/MIDD-HPC-Admin/documentation/connecting/open-ondemand.html#vs-code-tunnel)
 
 
 
 
 
 ## Onine Tool Browser-based Workflow Set-up Instructions
-*For use if you do not have access to Middlebury HPC*
+*To use the same pipeline without access to Middlebury HPC*
 
 In order perform analyses using brower-accessed tools (GUIs), 
 1. create a Galaxy account by connecting to the [US Galaxy Server](https://galaxyproject.org/use/)
