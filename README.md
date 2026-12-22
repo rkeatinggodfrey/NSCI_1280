@@ -19,7 +19,7 @@ Recent advances in genomics underlie profound shifts in our ability to identify 
 9. Collaborate in interactive exercises reinforcing theoretical concepts through creative problem-solving.
 10. Critically evaluate the use of genomic datasets to apply different concepts and analyses.
 
-### Overview of Genomics Pipeline
+### Overview of Genomics Workflow
 
 
 ### Detailed Course Schedule
