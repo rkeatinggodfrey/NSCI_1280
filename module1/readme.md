@@ -38,10 +38,45 @@ cd # change directory (move from one foler to another)
 
 ```bash
 mkdir # make a new directory
-touch # create a new file
-nano # create a new file or edit existing file 
+touch # creates an empty file
+nano # opens file or in editor or opens a new file if name does not exist
+
+mv # moves a file to a new location OR renames a file
+mv [OPTIONS] SOURCE DESTINATION
+mv [OPTIONS] CURRENT_NAME NEW_NAME
+
+# **DANGER these commands delete without recovery DANGER**
+rm # delete a file
+rmdir # delete an empty directory 
+rm -r # delete a directory and all of its contents 
+# **DANGER these commands delete without recovery DANGER**
+
 ```
 
 *Example*: ```mkdir sequences``` will make a new folder called "sequences"
 
 *Example*: ```nano my_sequences.txt``` will open a blank text file called "my_sequences"
+
+*Example*: ```mv -i my_sequences.txt your_sequences.txt``` will rename a file called "my_sequences" to "your_sequences" and will ask you to confirm
+
+#### (3) SLURM-relevant commands
+```bash
+sbatch  script.sh # submit a job
+squeue  # check on a job that has been submitted
+scancel JOBID # cancel a submitted job using the job identification number
+sinfo # see which HPC partitions are available
+```
+
+
+#### (X) Common Options (Flags)
+
+Most shell commands (in Bash, Zsh, etc.) follow standard conventions for options (flags), which begin with a single hyphen (-) for short single-letter options or a double hyphen (--) for long word options
+
+
+```-i / -- ```  Interactive: asks for confirmation before executing command
+
+```-f / --force```  Force: forces command to run even if it means overwriting or ignoring non-existent files
+
+```-h / --help``` Help: shows help menu for a command
+
+```-v / --verbose``` Verbose: outputs progress of a command 
