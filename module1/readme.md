@@ -18,6 +18,12 @@ Instead, it begins by learning to *remote access into* (SSH) an institutional se
 </p>
 
 
+### Accessing Ada
+
+You are expected to follow Middlebury's Code of Conduct for information technology and best practices for HPC use. Review Community Guidelines [here](https://middlebury.github.io/MIDD-HPC-Admin/guidelines.html)
+
+For details on how to log into Ada, please see the [Getting Started Doc](module1/getting_started.md)
+
 
 ### Shell Commands
 
@@ -40,6 +46,8 @@ cd # change directory (move from one foler to another)
 mkdir # make a new directory
 touch # creates an empty file
 nano # opens file or in editor or opens a new file if name does not exist
+
+cp FILE DESTINATION # copies a file to a new directory
 
 mv # moves a file to a new location OR renames a file
 mv [OPTIONS] SOURCE DESTINATION
