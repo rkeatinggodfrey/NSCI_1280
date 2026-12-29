@@ -20,7 +20,7 @@ Recent advances in genomics underlie profound shifts in our ability to identify 
 5. Identify and remove potential contaminants from genomic datasets.
 6. Understand the principles of genome annotation and apply basic annotation techniques to identify genome features.
 7. Analyze and interpret results from annotation pipelines, including functional annotation and ortholog analysis.
-8. Apply the concepts learned in class to identify genes of the nervous system receptors and compare across species.
+8. Apply the concepts learned in class to identify genes involved in nociception and compare across species.
 9. Collaborate in interactive exercises reinforcing theoretical concepts through creative problem-solving.
 10. Critically evaluate the use of genomic datasets to apply different concepts and analyses.
 
@@ -30,39 +30,35 @@ We will be performing our analyses on [Ada, Middlebury's HPC](https://middlebury
 ### Overview of Genomics Pipeline
 
 
-### Detailed Course Schedule
+### Course Schedule
 
 **MODULE I: INTRODUCTION TO (NEURO) GENOMICS**
 | Date | Lecture | Topics & Skills | Softwares| Readings |
 | -------- | -------- | -------- | -------- |-------- |
-| Tue. Jan 5th | Computing for genomics | Introduction to genomics & HPCs; shell commands | ```sra-toolkit``` ```longqc``` | readings |
+| Tue. Jan 5th | Computing for genomics | Introduction to genomics & HPCs; shell commands | VS Code, GitHub & Git | [Linux command line for beginners](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview) |
+| Wed. Jan 6th | Computing for genomics | Sequence data, SLURM | ```sra-toolkit``` ```longqc``` | reading |
+
 
 **MODULE II: GENOME ASSEMBLY**
 | Date | Lecture | Topics & Skills | Softwares| Readings |
 | -------- | -------- | -------- | -------- |-------- |
-| Wed. Jan 6th | Genome Assembly | Assembly methods; SLURM | ```kmc``` ```hifiasm```     | [Cheng et al. 2021](https://doi.org/10.1038/s41592-020-01056-5) Main & Results sections|
+| Thu. Jan 7th | Genome Assembly | Assembly methods | ```kmc``` ```hifiasm```     | [Cheng et al. 2021](https://doi.org/10.1038/s41592-020-01056-5) Main & Results sections|
+| Tues. Jan 12th | Assembly Quality Assessment | Assembly statistics & blobplots|  ```busco``` ```blobtools``` | readings |
+| Wed. Jan 13th | Repeat Masking | Repeated elements|  ```repeatmodeler``` ```repeatmasker``` | readings |
 
 
-**MODULE III: QUALITY ASSESSEMENT**
+**MODULE III: GENOME ANNOTATION**
 | Date | Lecture | Topics & Skills | Softwares| Readings |
 | -------- | -------- | -------- | -------- |-------- |
-| Thu. Jan 7th | Assembly Quality Assessment | Assembly statistics & blobplots|  ```busco``` ```blobtools``` | readings |
-| Tue. Jan 12th | Repeat Masking | Repeated elements|  ```repeatmodeler``` ```repeatmasker``` | readings |
+| Thu. Jan 14th | Structural Annotation | Evidence-guided and *Ab inito* methods|  ```Braker``` ```Helixer``` | readings |
+| Tue. Jan 19th | Library Instruction: Research methods | Finding published genome for class project| NCBI | readings |
+| Wed. Jan 20th | Functional Annotation | BLAST-based methods|  ```eggNOGmapper``` | readings |
+| Thu. Jan 21th | Novel genome annotation | structural & functional annotation |  ```Helixer``` ```eggNOGmapper``` | readings |
 
 
-
-**MODULE IV: GENOME ANNOTATION**
+**MODULE IV: NOCICEPTION GENES GROUP PROJECTS**
 | Date | Lecture | Topics & Skills | Softwares| Readings |
 | -------- | -------- | -------- | -------- |-------- |
-| Wed. Jan 13th | Structural Annotation | Evidence-guided and *Ab inito* methods|  ```Braker``` ```Helixer``` | readings |
-| Thu. Jan 14th | Functional Annotation | BLAST-based methods|  ```eggNOGmapper``` | readings |
-
-**MODULE IV: CLASS PROJECT**
-| Date | Lecture | Topics & Skills | Softwares| Readings |
-| -------- | -------- | -------- | -------- |-------- |
-| Tue. Jan 19th | Species Exploration | Research Methods|  | readings |
-| Wed. Jan 20th | Genome Annotation | New annotations |  | readings |
-| Thu. Jan 21th | Comparative genomics | Find orthologs| ```Orthofinder``` | readings |
-| Tue. Jan 26th | Comparative neurogenomics | Explore gene trees| ```R::ggtree``` | readings |
-| Wed. Jan 27th | Group project work day | Summarize results|  | readings |
+| Tue. Jan 26th | Comparative genomics | Find orthologs| ```Orthofinder``` | readings |
+| Wed. Jan 27th | Comparative neurogenomics | Explore gene trees| ```R::ggtree``` | readings |
 | Thu. Jan 28th | Presentations & class project summary | Discuss results & interpretation|  | readings |

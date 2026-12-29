@@ -18,10 +18,22 @@ Visit [this Visual Studio page](https://code.visualstudio.com/docs/setup/mac) pa
 
 Visit [this Visual Studio page](https://code.visualstudio.com/docs/setup/windows) for instructions on installing VSCode on Windows OS.
 
-### (2) Create a Github account
+### (2) Create a GitHub account
 
+Create a GitHub [here](github.com/signup) using a personal email address (one you manage and will not lose access to). Be sure to add your institutional email as a back up. 
 
 ### (3) Install Git 
+
+To install Git locally on a Mac, open the terminal window and type
+```git --version```
++ If Git is already install, this will show you the version and, if necessary, ask if you want to update it
++ If Git is not installed, this command will ask if you want to install it
+
+To configure the Git application to your GitHub Acccount, run the following commands in your terminal where 
+
+```git config --global user.name [Your GitHub User Name]```
+
+```git config --global user.email [your-github-email@example.com]```
 
 
 ### (4) Log onto Ada 
@@ -35,9 +47,9 @@ You will be asked to enter your password. When typing your password, you will no
 
 #### (4b) Open on Demand
 
-You can log into Ada via a webportal provided by Open on Demand. Visit  https://ood.middlebury.edu while on the PantherNet Wifi and log in using your Midd credentials.
+You can also log into Ada via a webportal provided by Open on Demand. Visit  https://ood.middlebury.edu while on the PantherNet Wifi and log in using your Midd credentials.
 
-### (5) Tunnel into HPC using Remote-Tunnels extension
+### (5) Tunnel into HPC using VS Code with Remote-Tunnels extension
 
 Follow instructions on the [Middlebury HPC documentation](https://middlebury.github.io/MIDD-HPC-Admin/documentation/connecting/open-ondemand.html#vs-code-tunnel)
 
