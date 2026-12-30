@@ -22,7 +22,7 @@ Instead, it begins by learning to *remote access into* (SSH) an institutional se
 
 You are expected to follow Middlebury's Code of Conduct for information technology and best practices for HPC use. Review Community Guidelines [here](https://middlebury.github.io/MIDD-HPC-Admin/guidelines.html)
 
-For details on how to log into Ada, please see the [Getting Started Doc](module1/getting_started.md)
+For details on how to log into Ada, please see the [Getting Started Doc](getting_started.md)
 
 
 ### Shell Commands
