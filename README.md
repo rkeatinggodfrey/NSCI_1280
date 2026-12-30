@@ -28,6 +28,9 @@ Recent advances in genomics underlie profound shifts in our ability to identify 
 We will be performing our analyses on [Ada, Middlebury's HPC](https://middlebury.github.io/MIDD-HPC-Admin/).
 
 ### Overview of Genomics Pipeline
+<p align="center">
+  <img src="images/pipeline_text.png" alt="genomics pipeline" width="500">
+</p>
 
 
 ### Course Schedule
@@ -50,9 +53,10 @@ We will be performing our analyses on [Ada, Middlebury's HPC](https://middlebury
 **MODULE III: GENOME ANNOTATION**
 | Date | Lecture | Topics & Skills | Softwares| Readings |
 | -------- | -------- | -------- | -------- |-------- |
-| Thu. Jan 14th | Structural Annotation | Evidence-guided and *Ab inito* methods|  ```Braker``` ```Helixer``` | readings |
+| Thu. Jan 14th | Nociception | Evidence-guided and *Ab inito* methods|  ```Braker``` ```Helixer``` | readings |
 | Tue. Jan 19th | Library Instruction: Research methods | Finding published genome for class project| NCBI | readings |
-| Wed. Jan 20th | Functional Annotation | BLAST-based methods|  ```eggNOGmapper``` | readings |
+| Thu. Jan 20th | Structural Annotation | Evidence-guided and *Ab inito* methods|  ```Braker``` ```Helixer``` | readings |
+| Wed. Jan 21th | Functional Annotation | BLAST-based methods|  ```eggNOGmapper``` | readings |
 | Thu. Jan 21th | Novel genome annotation | structural & functional annotation |  ```Helixer``` ```eggNOGmapper``` | readings |
 
 

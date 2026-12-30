@@ -2,21 +2,18 @@
 
 ## Middlebury HPC Workflow Set-up Instructions
 
-These instructions walk you through the tools and processes we will use to access Middlebury's HPC, Ada. 
+These instructions walk you through the tools and processes we will use to access Middlebury's HPC, Ada, and to organize files for this course. You must be connected to the internet via Middlebury PantherNet wifi or the Global Protect VPN for this course.
 
 In order perform analyses in this course, you will need to 
-1. install the code editor, Visual Studio Code, on your laptop
-1. create (or know how to log into) your own github account 
-1. install git on your laptop
-1. access Ada via SSH or Open on Demand
-1. access Ada via VSCode and the Remote-Tunnels extension
-1. enable lmod on Ada
+1. install the code editor, Visual Studio Code, on your laptop & add Remote-Tunnels extension
+1. create (or know how to log into) your own github account & install git on your laptop
+1. access Ada via SSH or Open on Demand & enable lmod on Ada
+1. access Ada via VSCode Tunnel set up through Open on Demand
 
 ### (1) Install VSCode
 
 Visit [this Visual Studio page](https://code.visualstudio.com/docs/setup/mac) page for instructions on how to install VSCode on MacOS
 
-Visit [this Visual Studio page](https://code.visualstudio.com/docs/setup/windows) for instructions on installing VSCode on Windows OS.
 
 ### (2) Create a GitHub account
 
@@ -45,15 +42,14 @@ To configure the Git application to your GitHub Acccount, run the following comm
 
 You will be asked to enter your password. When typing your password, you will not see a cursor moving or any text entered. This is normal. Type in your password carefully and hit enter. If you think you made a mistake, hit backspace at least as many times as the length of your password and try again before hitting enter.
 
+### Enable lmod on Ada
+
+Follow the instructions provided by [Middlebury HPC Documentation](https://middlebury.github.io/MIDD-HPC-Admin/documentation/software/modules.html#enabling-lmod)
+
 #### (4b) Open on Demand
 
 You can also log into Ada via a webportal provided by Open on Demand. Visit  https://ood.middlebury.edu while on the PantherNet Wifi and log in using your Midd credentials.
 
 ### (5) Tunnel into HPC using VS Code with Remote-Tunnels extension
 
-Follow instructions on the [Middlebury HPC documentation](https://middlebury.github.io/MIDD-HPC-Admin/documentation/connecting/open-ondemand.html#vs-code-tunnel)
-
-
-### (6) Enable lmod on Ada
-
-Follow the instructions provided by 
+Follow instructions in the [Middlebury HPC documentation](https://middlebury.github.io/MIDD-HPC-Admin/documentation/connecting/open-ondemand.html#vs-code-tunnel) to use Open on Demand and VS Code to tunnel in to Ada.
